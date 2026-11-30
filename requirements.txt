@@ -1,0 +1,24 @@
+
+# MLOps
+dvc
+dvc-s3
+dagshub
+mlflow
+
+# Machine Learning
+scikit-learn
+pandas
+numpy
+scipy
+
+# Data Visualization
+matplotlib
+seaborn
+
+# Jupyter Notebooks
+jupyter
+ipykernel
+
+# Utilities
+pyyaml
+joblib
