@@ -1,2 +1,4 @@
 /.venv
 /diabetes.csv
+/mlartifacts/
+/mlflow.db
